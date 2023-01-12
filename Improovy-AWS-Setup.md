@@ -14,3 +14,5 @@ You'll need to get the `improovy_background_service_key.pem` file from Thomas Mo
 ```bash
 ssh -i "improovy_background_service_key.pem" ec2-user@ec2-44-211-248-16.compute-1.amazonaws.com
 ```
+
+Then go to [AWS Code Deploy](https://us-east-1.console.aws.amazon.com/codesuite/codedeploy/deployments?region=us-east-1&deployments-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjUwLCJpIjowfQ) and you'll see each deployment.
